@@ -12,7 +12,7 @@
 
 * Application security
 
-### Getting Started
+**Getting Started**
 
 * [[Define a client]]
 * [[Link a remote application]]
@@ -21,22 +21,22 @@
   * [[Dynamic test suites]]
   * [[Chained test suites]]
 
-### Alarms
+**Alarms**
 
 * Alarm concepts
   * [[Events]]
   * [[Alarms]]
   * [[Notifications]]
 
-### Monitoring application
+**Monitoring application**
 
 * [[Dashboard information]]
 * [[Application status]]
 * [[Test suite execution status]]
 
-### Automatic API documentation
+**Automatic API documentation**
 
 * [[API Documentation]]
 
-### Future developments
-### Contributions
+**Future developments**
+**Contributions**
