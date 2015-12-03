@@ -1,8 +1,10 @@
 ![Seneca](http://senecajs.org/files/assets/seneca-logo.png)
-> A [Seneca.js] testing toolkit
+> A [[Seneca|http://senecajs.org]] testing toolkit
 
 
 ***
+
+![](http://alexandrumircea.ro/images/share/sentinel.ico)
 
 **Sentinel - a simple to use and configure test systems for Seneca web applications.**
 
