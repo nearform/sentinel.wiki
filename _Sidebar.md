@@ -1,4 +1,4 @@
-#### Intro
+### Intro
 
 * [[Why Sentinel]]
 * [[What is Mite]]
@@ -28,15 +28,15 @@
   * [[Alarms]]
   * [[Notifications]]
 
-## Monitoring application
+### Monitoring application
 
 * [[Dashboard information]]
 * [[Application status]]
 * [[Test suite execution status]]
 
-## Automatic API documentation
+### Automatic API documentation
 
 * [[API Documentation]]
 
-## Future developments
-## Contributions
+### Future developments
+### Contributions
