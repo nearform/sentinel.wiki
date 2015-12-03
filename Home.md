@@ -1,6 +1,9 @@
 ![Seneca](http://senecajs.org/files/assets/seneca-logo.png)
 > A [Seneca.js] testing toolkit
 
+
+***
+
 Lead Maintainer: [Mircea Alexandru](https://github.com/mirceaalexandru)
 
 
@@ -36,4 +39,3 @@ The test system is composed from two different parts:
   * The mite plugin must be loaded by the host seneca application. No other configuration is required.
   * To start the seneca-sentinel application please take a look on its documentation.
     * After seneca-sentinel is started the connection to the application to be monitored can be added.
-
