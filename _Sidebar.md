@@ -39,4 +39,9 @@
 * [[API Documentation]]
 
 **Future developments**
+
+* [[Targets]]
+
 **Contributions**
+
+* [[How?]]
