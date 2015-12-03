@@ -1,4 +1,4 @@
 # Intro
 
-* Sentinel
-* Mite
+* [[Sentinel]]
+* [[Mite]]
