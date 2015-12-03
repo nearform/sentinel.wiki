@@ -18,11 +18,19 @@ npm install
 
 to get modules you need.
 
-Copy the config.template.js to config.mine.js, setup the Mongo database and then enter the configuration into the config.mine.js file.
+Copy the config.template.js to config.mine.js, setup the MongoDB and then enter the configuration into the config.mine.js file.
 
 Start application by running:
 
+`
 node app.js
+`
+
+or 
+
+`
+npm run start
+`
 
 You can then access the application’s UI from any browser at 
 
