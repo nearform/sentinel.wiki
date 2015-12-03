@@ -4,7 +4,7 @@
 
 ***
 
-![](http://alexandrumircea.ro/images/share/sentinel.ico)
+![](http://alexandrumircea.ro/images/share/sentinel/sentinel.ico)
 
 **Sentinel - a simple to use and configure test systems for Seneca web applications.**
 
