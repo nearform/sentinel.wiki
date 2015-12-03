@@ -8,7 +8,7 @@
 * [[Sentinel]]
 * [[Mite]]
 
-# Getting Started
+# Security
 
 * Application security
 
@@ -20,5 +20,23 @@
   * [[Simple test suites]]
   * [[Dynamic test suites]]
   * [[Chained test suites]]
-* [[Dashboard information]]
 
+# Alarms
+
+* Alarm concepts
+  * [[Events]]
+  * [[Alarms]]
+  * [[Notifications]]
+
+# Monitoring application
+
+* [[Dashboard information]]
+* [[Application status]]
+* [[Test suite execution status]]
+
+# Automatic API documentation
+
+* [[API Documentation]]
+
+# Future developments
+# Contributions
