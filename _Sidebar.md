@@ -3,16 +3,16 @@
 * [[Why Sentinel]]
 * [[What is Mite]]
 
-## Installation
+### Installation
 
 * [[Sentinel]]
 * [[Mite]]
 
-## Security
+### Security
 
 * Application security
 
-## Getting Started
+### Getting Started
 
 * [[Define a client]]
 * [[Link a remote application]]
@@ -21,7 +21,7 @@
   * [[Dynamic test suites]]
   * [[Chained test suites]]
 
-## Alarms
+### Alarms
 
 * Alarm concepts
   * [[Events]]
