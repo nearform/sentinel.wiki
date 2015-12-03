@@ -3,12 +3,12 @@
 * [[Why Sentinel]]
 * [[What is Mite]]
 
-### Installation
+**Installation**
 
 * [[Sentinel]]
 * [[Mite]]
 
-### Security
+**Security**
 
 * Application security
 
