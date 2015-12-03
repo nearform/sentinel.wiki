@@ -10,7 +10,7 @@
 
 **Security**
 
-* Application security
+* [[Application security]]
 
 **Getting Started**
 
